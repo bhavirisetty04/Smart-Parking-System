@@ -1,10 +1,10 @@
-# 🚗 Smart Parking System
+# Smart Parking System
 
 > An IoT-based Smart Parking System that automates vehicle detection, license plate recognition, parking duration tracking, billing, RFID payment verification, and barrier gate control using Arduino Uno and Python.
 
 ---
 
-# 📖 Table of Contents
+# Table of Contents
 
 * Description
 * Features
@@ -23,7 +23,7 @@
 
 ---
 
-# 📌 Description
+# Description
 
 The **Smart Parking System** is an IoT-based automation project developed to eliminate manual parking operations in commercial parking areas.
 
@@ -41,22 +41,22 @@ The project combines **Arduino Uno**, **Python**, **OpenCV**, **RFID**, and **Cl
 
 ---
 
-# ✨ Features
+#  Features
 
-* 🚗 Automatic vehicle detection
-* 📷 License Plate Recognition (LPR)
-* ⏱ Parking duration calculation
-* 💰 Automated billing
-* 💳 RFID payment verification
-* 🚧 Automatic gate control
-* ☁ Cloud database logging
-* 📊 User Interface
-* 🔄 Arduino-PC serial communication
-* 📈 Real-time parking monitoring
+*  Automatic vehicle detection
+*  License Plate Recognition (LPR)
+*  Parking duration calculation
+*  Automated billing
+*  RFID payment verification
+*  Automatic gate control
+*  Cloud database logging
+*  User Interface
+*  Arduino-PC serial communication
+*  Real-time parking monitoring
 
 ---
 
-# 🏗 System Architecture
+#  System Architecture
 
 ```
 Vehicle
@@ -82,7 +82,7 @@ Gate Opens / Closes
 
 ---
 
-# 🔧 Hardware Requirements
+#  Hardware Requirements
 
 | Component                | Quantity    |
 | ------------------------ | ----------- |
@@ -99,7 +99,7 @@ Gate Opens / Closes
 
 ---
 
-# 🔌 Wiring Schematic
+#  Wiring Schematic
 
 ## RFID RC522 → Arduino Uno
 
@@ -148,7 +148,7 @@ Gate Opens / Closes
 
 ---
 
-# 💻 Software Requirements
+# Software Requirements
 
 * Python 3.10+
 * Arduino IDE
@@ -160,7 +160,7 @@ Gate Opens / Closes
 
 ---
 
-# ⚙ Software Setup Instructions
+# Software Setup Instructions
 
 ## 1. Clone Repository
 
@@ -205,7 +205,7 @@ python Parking.py
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```
 Smart-Parking-System
@@ -231,7 +231,7 @@ Smart-Parking-System
 
 ---
 
-# 🚀 Usage Guide
+# Usage Guide
 
 ### Entry Process
 
@@ -261,7 +261,7 @@ Smart-Parking-System
 
 ---
 
-# 💰 Billing Logic
+#  Billing Logic
 
 | Parking Duration        | Fee |
 | ----------------------- | --- |
@@ -270,7 +270,7 @@ Smart-Parking-System
 
 ---
 
-# 🔄 Working Principle
+#  Working Principle
 
 ```
 Vehicle Arrives
@@ -302,7 +302,7 @@ Update Database
 
 ---
 
-# 📊 Results
+#  Results
 
 * Successful automated parking management
 * Fast vehicle processing (<10 seconds)
@@ -313,7 +313,7 @@ Update Database
 
 ---
 
-# 🚀 Future Improvements
+# Future Improvements
 
 * Raspberry Pi-based standalone system
 * Real-time slot detection using ultrasonic sensors
@@ -326,7 +326,7 @@ Update Database
 
 ---
 
-# 🛠 Technologies Used
+# Technologies Used
 
 * Arduino Uno
 * Python
@@ -340,7 +340,7 @@ Update Database
 
 ---
 
-# 👨‍💻 Contributors
+# Contributors
 
 **B. Sachithanand**
 
@@ -352,7 +352,7 @@ SRM University AP
 
 ---
 
-# 📜 License
+# License
 
 This project is developed for educational and academic purposes.
 
